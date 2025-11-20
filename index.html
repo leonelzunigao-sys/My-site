@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eneba-Like SPA: Detalle de Producto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🎮 Eneba-Simulada Store</h1>
+    </header>
+
+    <main id="producto-container">
+        <section id="detalle-producto" class="fade-in">
+
+            <div id="imagen-3d-container" class="product-image-area">
+                <img id="imagen-principal" src="" alt="Imagen principal del producto">
+            </div>
+
+            <aside id="mini-galeria">
+                </aside>
+            
+            <div id="info-y-controles">
+                <h2 id="nombre-producto"></h2>
+                <p id="descripcion-corta"></p>
+                <p class="precio-stock">Precio: <span id="precio-producto"></span></p>
+
+                <div class="interaccion-stock">
+                    <div id="stock-mensaje" class="stock-oculto"></div>
+                    <p id="stock-disponible" class="precio-stock">Stock: <span id="stock-cantidad"></span> unidades</p>
+                </div>
+
+                <div class="selector-cantidad">
+                    <label for="cantidad">Cantidad:</label>
+                    <div class="control-cantidad">
+                        <button id="btn-restar" class="btn-cantidad">-</button>
+                        <input type="number" id="cantidad-input" value="1" min="1" readonly>
+                        <button id="btn-sumar" class="btn-cantidad">+</button>
+                    </div>
+                </div>
+
+                <button id="btn-agregar-carrito">
+                    <i class="fas fa-shopping-cart"></i> Agregar al Carrito
+                </button>
+            </div>
+
+        </section>
+        
+    </main>
+    
+    <script src="https://kit.fontawesome.com/b5dd66d860.js" crossorigin="anonymous"></script>
+    <script src="interactividad.js"></script>
+</body>
+</html>
